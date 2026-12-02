@@ -1,6 +1,6 @@
 # Cybersecurity Journey
 
-Documenting my path in cybersecurity from zero to professional (Blue Team).
+Documenting my path in cybersecurity from zero to professional (Blue Team/SOC).
 
 ## Background
 
